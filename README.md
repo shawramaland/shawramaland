@@ -1,6 +1,12 @@
-# Hello There, my name is Gershon (or Garry in short)👋
+# Hello there! I'm Gershon (Garry) Zmora 👋
 
-IT Support Specialist with 3 years of experience troubleshooting infrastructure, networking, and system issues in enterprise environments. Experienced in supporting GCP production systems including Compute Engine, VPC, IAM, and Kubernetes, supporting enterprise customers and resolving technical issues. Google ACE Certified.
+IT Support Specialist with over 3 years of combined experience in technical support, cloud services, and enterprise IT support.
+
+I currently work at ReLine, providing remote and on-site IT support, troubleshooting everyday technical issues, and assisting with user administration, endpoint management, and employee onboarding and offboarding.
+
+Previously, I provided customer technical support for Google Cloud Platform and Google Workspace at Cognizant and Concentrix. I hold the Google Associate Cloud Engineer certification and continue to develop my skills through personal projects and hands-on labs.
+
+**[Portfolio website](https://shawramaland.github.io/shawramaland/) · [LinkedIn](https://www.linkedin.com/in/gershonz)**
 
 ---
 
@@ -8,18 +14,19 @@ IT Support Specialist with 3 years of experience troubleshooting infrastructure,
 
 | Area | Tools |
 |------|-------|
-| ☁️ Cloud & SaaS | GCP (Compute Engine, VPC, IAM, GKE), Cloud Logging, gcloud CLI, Google Workspace Admin, Microsoft 365 |
-| 🖥️ IT & Infrastructure | Active Directory, RDP, SSH, hardware troubleshooting, system provisioning |
-| 🌐 Networking | TCP/IP, DNS, VPN, firewall rules, IP troubleshooting |
-| 🛠️ Support Tools | Ticketing systems, monitoring & logging tools, remote support tools |
-| 💻 OS | Linux (Ubuntu, CentOS), Windows 10/11, Windows Server, macOS |
-| 🔐 Learning | Cybersecurity (TryHackMe), Linux Journey (LabEx) |
+| 🖥️ IT administration | Active Directory, Microsoft 365, Entra ID, Exchange Online, MFA, group and permission management |
+| 📱 Endpoints & collaboration | Intune, SharePoint, OneDrive, endpoint provisioning, onboarding and offboarding |
+| 🛠️ IT support tools | Atera, PowerShell, AnyDesk, RDP, remote troubleshooting, ticket management |
+| 🌐 Networking | TCP/IP, DNS, VPN (FortiClient, Sophos, Cisco Secure Client), IP troubleshooting |
+| ☁️ Cloud & SaaS support | GCP (Compute Engine, VPC, IAM, GKE), Cloud Logging, gcloud CLI, Google Workspace |
+| 💻 Operating systems | Windows 10/11, Windows Server, macOS, Linux (Ubuntu, CentOS) |
+| 🔐 Projects & learning | Docker, Kubernetes, Git, Python, TryHackMe, LabEx |
 
 ---
 
 ## Tech Stack
 
-**Tools & Infrastructure**
+**Support, infrastructure & project tools**
 
 <a href="https://cloud.google.com"><img src="https://skillicons.dev/icons?i=gcp&theme=dark" alt="GCP" /></a>
 <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" /></a>
@@ -28,7 +35,7 @@ IT Support Specialist with 3 years of experience troubleshooting infrastructure,
 <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash" /></a>
 <a href="https://learn.microsoft.com/en-us/powershell/"><img src="https://skillicons.dev/icons?i=powershell&theme=dark" alt="PowerShell" /></a>
 
-**Languages & Frameworks**
+**Languages & frameworks used in personal projects**
 
 <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a>
@@ -54,8 +61,9 @@ IT Support Specialist with 3 years of experience troubleshooting infrastructure,
 
 ## Projects
 
+- 🖥️ **[Retro Desktop Portfolio](https://shawramaland.github.io/shawramaland/)** — interactive Windows 95-inspired portfolio showcasing my experience, skills, certifications, and projects.
 - ☢️ **[PDA-74 Zone Monitor (SysMonitor)](https://github.com/shawramaland/SysMonitor)** — terminal-based system monitoring tool that tracks CPU, memory, disk, and network activity in real time. Includes process scanning and event logging for troubleshooting and diagnostics. Built with Python and psutil.
-- 📋 **[Job Tracker](https://github.com/shawramaland/jobtracking)** — built while job hunting. Tracks applications, statuses, follow-ups, and interview notes. Has arcade games for the waiting. Dockerized and on Docker Hub.
+- 📋 **[Job Tracker](https://github.com/shawramaland/jobtracking)** — personal application for organizing a job search. Tracks applications, statuses, follow-ups, and interview notes. Has arcade games for the waiting. Dockerized and on Docker Hub.
 - 📓 **[Journal App](https://github.com/shawramaland/JournalApp)** — desktop journal built with Java and JavaFX. Password-protected, rich text editor, SQLite storage. Started in 2023, revisited in 2026.
 
 ---
@@ -68,4 +76,4 @@ IT Support Specialist with 3 years of experience troubleshooting infrastructure,
 
 ---
 
-*Open to IT Support / System Administrator / IT Operations roles.*
+*Interested in IT operations, system administration, and continuous learning.*
